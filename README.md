@@ -15,6 +15,5 @@
 ### :gear: Features
 * **Session Guard:** Prevent room-backtracking with Alt+X.
 * **Notification Toggle:** Enable/Disable overlays in menu.
-* **Minimalist UI:** Built for speed and stealth.
 
 > *Note: Exclusively for BetterDiscord.*
